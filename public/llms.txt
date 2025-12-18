@@ -1,0 +1,87 @@
+# MacMac Excavators - LLM Context File
+
+## Site Overview
+MacMac Excavators is an Australian-owned provider of high-quality compact mini excavators. We specialize in 1.2-tonne and 1.8-tonne models designed for tight access jobs in Australian conditions.
+
+## Business Information
+- **Company**: MacMac Excavators
+- **Location**: Macclesfield, SA 5153, Australia
+- **Domain**: https://macmacexcavators.com.au
+- **Contact**: sales@macmacexcavators.com.au | 1300 MAC MAC
+- **Market**: Australia-wide
+- **Status**: Pre-launch phase - stock arriving soon
+
+## Products
+
+### MacMac 1.2 Mini Excavator
+- **Weight**: 1200 kg (1.2 tonne)
+- **Engine**: KD15UF Diesel, 7.6 kW
+- **Width**: 940 mm (compact for tight access)
+- **Digging Depth**: 1725 mm
+- **Bucket Capacity**: 0.02 m³
+- **Key Features**: Rubber tracks, dozer blade, mechanical track tensioning
+- **Ideal For**: Plumbing, landscaping, trenching in residential areas
+- **URL**: https://macmacexcavators.com.au/excavators/macmac-1-2
+
+### MacMac 1.8 Mini Excavator
+- **Weight**: 1800 kg (1.8 tonne)
+- **Engine**: Kubota D902, 11.8 kW
+- **Width**: 1100 mm (retractable tracks)
+- **Bucket Capacity**: 0.04 m³
+- **Key Features**: Genuine Kubota engine, retractable tracks, higher lifting capacity
+- **Ideal For**: Contractors, commercial sites, larger earthmoving projects
+- **URL**: https://macmacexcavators.com.au/excavators/macmac-1-8
+
+## Site Structure
+
+### Main Pages
+- **Home**: https://macmacexcavators.com.au/
+  Hero section, featured products, value propositions
+  
+- **Excavators**: https://macmacexcavators.com.au/excavators
+  Product catalog with MacMac 1.2 and 1.8 models
+  
+- **About**: https://macmacexcavators.com.au/about
+  Company mission, values, and future plans
+  
+- **Contact**: https://macmacexcavators.com.au/contact
+  Inquiry form, contact details, location information
+
+### Legal Pages
+- **Privacy Policy**: https://macmacexcavators.com.au/privacy-policy
+- **Terms & Conditions**: https://macmacexcavators.com.au/terms-and-conditions
+
+## Key Terminology
+- **Mini Excavator**: Compact earthmoving equipment under 2 tonnes
+- **Tight Access**: Ability to work in confined spaces (residential backyards, narrow sites)
+- **Dozer Blade**: Front-mounted blade for grading and leveling
+- **Rubber Tracks**: Tracks that protect surfaces (concrete, asphalt, tiles)
+- **Kubota**: Premium Japanese engine manufacturer
+- **Earthmoving**: Industry term for excavation and site preparation
+
+## Target Audience
+- Plumbers and drainage contractors
+- Landscapers and garden designers
+- Residential builders
+- DIY property owners
+- Commercial contractors
+
+## Unique Selling Points
+1. Australian-owned and operated
+2. Designed for Australian climate and conditions
+3. Affordable pricing without compromising quality
+4. Local support network (in development)
+5. Proven engines (Kubota, KD)
+
+## Current Status
+Pre-launch phase. First shipment of MacMac 1.2 and 1.8 models arriving soon. All products currently show "Arriving Soon" status. Contact form available for pre-registration and inquiries.
+
+## SEO Focus
+- Mini excavators Australia
+- Compact excavators
+- 1.2 tonne excavator
+- 1.8 tonne excavator
+- Tight access excavators
+- Earthmoving equipment Australia
+- Kubota excavators
+
